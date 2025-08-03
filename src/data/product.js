@@ -1,0 +1,68 @@
+const products = [
+  {
+    id: 1,
+    name: 'Camera',
+    price: 50000,
+    category: 'Photgraphy',
+    rating: 4.5,
+    image: 'https://images.pexels.com/photos/90946/pexels-photo-90946.jpeg',
+  },
+  {
+    id: 2,
+    name: 'Lens',
+    price: 36999,
+    category: 'Photgraphy ',
+    rating: 4.0,
+    image: 'https://images.pexels.com/photos/279906/pexels-photo-279906.jpeg',
+  },
+  {
+    id: 3,
+    name: 'Lens',
+    price: 44999,
+    category: 'Photgraphy',
+    rating: 4.2,
+    image: 'https://images.pexels.com/photos/3602258/pexels-photo-3602258.jpeg',
+  },
+  {
+    id: 4,
+    name: 'Camear',
+    price: 77999,
+    category: 'Photgraphy',
+    rating: 4.8,
+    image: 'https://images.pexels.com/photos/15174393/pexels-photo-15174393.jpeg',
+  },
+  {
+    id: 5,
+    name: 'Thinkpad',
+    price: 63999,
+    category: 'Laptop',
+    rating: 4.5,
+    image: 'https://images.pexels.com/photos/3550482/pexels-photo-3550482.jpeg',
+  },
+  {
+    id: 6,
+    name: 'Macbook',
+    price: 97999,
+    category: 'Laptop ',
+    rating: 4.0,
+    image: 'https://images.pexels.com/photos/20885454/pexels-photo-20885454.jpeg',
+  },
+  {
+    id: 7,
+    name: 'Asus',
+    price: 88999,
+    category: 'Laptop',
+    rating: 4.2,
+    image: 'https://images.pexels.com/photos/6611919/pexels-photo-6611919.jpeg',
+  },
+  {
+    id: 8,
+    name: 'HP',
+    price: 79999,
+    category: 'Laptop',
+    rating: 4.8,
+    image: 'https://images.pexels.com/photos/17706646/pexels-photo-17706646.jpeg',
+  },
+];
+
+export default products;
